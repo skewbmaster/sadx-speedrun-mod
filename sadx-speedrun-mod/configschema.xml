@@ -17,6 +17,9 @@
       <Property name="ForceReload" type="bool" defaultvalue="false" display="Force reload">
         <HelpText>Reload the save file forcefully every time you enter the main menu. It is dangerous if you plan to return to the main menu during an attempt</HelpText>
       </Property>
+	  <Property name="StartupTime" type="int" defaultvalue="10" minvalue="0" maxvalue="10" display="Startup message time">
+        <HelpText>The time in seconds that the Quick Save Reload startup message will be displayed for. Setting it to 0 disables it. This message can also be dismissed by pressing "Y"</HelpText>
+      </Property>
     </Group>
 	
 	<Group name="OtherSettings">

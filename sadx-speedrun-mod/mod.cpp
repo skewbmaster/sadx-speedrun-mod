@@ -25,6 +25,7 @@ extern "C"
 		std::string premadeSave = configFile->getString("QuickSaveSettings", "PremadeFile", "Custom");
 		std::string saveFilePath = configFile->getString("QuickSaveSettings", "SaveFilePath");
 		int save_num = configFile->getInt("QuickSaveSettings", "SaveNum", 99);
+		int startupMessageTimerLength = configFile->getInt("QuickSaveSettings", "StartupTime", 10);
 		bool isCCEF_Enabled = configFile->getBool("OtherSettings", "CCEF", true);
 		bool isFreeCamStart = configFile->getBool("OtherSettings", "FreeCam", false);
 		bool isSkipma_Enabled = configFile->getBool("OtherSettings", "Skipma", true);
@@ -42,7 +43,7 @@ extern "C"
 			else {
 				chosenFile = std::string(path) + "\\premadeSaves\\" + premadeSave + ".snc";
 			}
-			init_quick_save_reload(std::string(helper_funcs.GetMainSavePath()) + "\\", chosenFile, save_num, isQuickSaveForced);
+			init_quick_save_reload(std::string(helper_funcs.GetMainSavePath()) + "\\", chosenFile, save_num, isQuickSaveForced, startupMessageTimerLength);
 		}
 
 		DisplayChaoStatsInit();
