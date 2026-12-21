@@ -21,7 +21,7 @@ extern "C"
 		const IniFile* configFile = new IniFile(std::string(path) + "\\config.ini");
 
 		isQuickSaveEnabled = configFile->getBool("QuickSaveSettings", "Enabled", false);
-		bool isQuickSaveForced = configFile->getBool("QuickSaveSettings", "ForceLoad", false);
+		bool isQuickSaveForced = configFile->getBool("QuickSaveSettings", "ForceReload", false);
 		std::string premadeSave = configFile->getString("QuickSaveSettings", "PremadeFile", "Custom");
 		std::string saveFilePath = configFile->getString("QuickSaveSettings", "SaveFilePath");
 		int save_num = configFile->getInt("QuickSaveSettings", "SaveNum", 99);
